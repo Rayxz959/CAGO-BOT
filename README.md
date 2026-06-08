@@ -1,4 +1,4 @@
-# CAGO BOT
+# KOROK BOT
 
 """
 CAGOBOT - Integrated Waste Management & Recycling Prototype
